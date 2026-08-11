@@ -1,0 +1,10 @@
+{
+  "name": "Deteksi Jari Tangan Real-Time",
+  "description": "Aplikasi pendeteksi jumlah jari tangan secara real-time menggunakan webcam dan MediaPipe Tasks Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
